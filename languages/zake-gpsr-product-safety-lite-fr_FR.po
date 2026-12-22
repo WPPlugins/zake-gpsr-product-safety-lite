@@ -1,0 +1,103 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GPSR Product Safety Lite 1.0.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language: fr_FR\n"
+
+msgid "Manufacturer name"
+msgstr "Nom du fabricant"
+
+msgid "Manufacturer postal address"
+msgstr "Adresse postale du fabricant"
+
+msgid "Manufacturer email or website"
+msgstr "Email ou site web du fabricant"
+
+msgid "EU responsible person name"
+msgstr "Nom du responsable UE"
+
+msgid "EU responsible person postal address"
+msgstr "Adresse postale du responsable UE"
+
+msgid "EU responsible person email or website"
+msgstr "Email ou site web du responsable UE"
+
+msgid "Safety warnings (one per line)"
+msgstr "Avertissements de sécurité (un par ligne)"
+
+msgid "GPSR (EU Safety)"
+msgstr "GPSR (sécurité UE)"
+
+msgid "Lite displays the information entered on this product. Pro shop defaults and display settings are preserved but are not applied by Lite."
+msgstr "Lite affiche les informations saisies sur ce produit. Les réglages boutique et d’affichage Pro sont conservés mais ne sont pas appliqués par Lite."
+
+msgid "Product safety information"
+msgstr "Informations de sécurité du produit"
+
+msgid "Manufacturer"
+msgstr "Fabricant"
+
+msgid "EU responsible person"
+msgstr "Personne responsable UE"
+
+msgid "Safety warnings"
+msgstr "Avertissements de sécurité"
+
+msgid "GPSR Lite"
+msgstr "GPSR Lite"
+
+msgid "GPSR Product Safety – Lite"
+msgstr "GPSR Product Safety – Lite"
+
+msgid "Edit a WooCommerce product and open its GPSR (EU Safety) tab to enter manufacturer details, EU responsible person details and safety warnings."
+msgstr "Modifiez un produit WooCommerce et ouvrez son onglet GPSR (Sécurité UE) pour saisir les informations du fabricant, du responsable UE et les avertissements de sécurité."
+
+msgid "Edit products"
+msgstr "Modifier les produits"
+
+msgid "Your Pro options are preserved"
+msgstr "Vos options Pro sont conservées"
+
+msgid "Lite never changes your Pro licence, shop defaults, custom title, display position or structured-data settings. It does not change the per-product choice to use shop defaults. Shared product fields remain available when you switch editions."
+msgstr "Lite ne modifie jamais votre licence Pro, les réglages boutique, le titre personnalisé, la position d’affichage ni les réglages de données structurées. Il ne change pas non plus le choix par produit d’utiliser les réglages boutique. Les champs produit partagés restent disponibles lors du changement d’édition."
+
+msgid "After switching from Pro, products relying only on shop defaults will not show those details in Lite. Enter information on each product or reactivate Pro. Pro shortcodes, custom placement and structured data are not provided by Lite."
+msgstr "Après le retour depuis Pro, les produits qui reposaient uniquement sur les réglages boutique n’afficheront pas ces informations dans Lite. Saisissez les informations sur chaque produit ou réactivez Pro. Les shortcodes Pro, le placement personnalisé et les données structurées ne sont pas fournis par Lite."
+
+msgid "Available in GPSR Pro"
+msgstr "Disponible dans GPSR Pro"
+
+msgid "Shop-wide manufacturer and EU responsible person defaults"
+msgstr "Valeurs par défaut du fabricant et du responsable UE pour toute la boutique"
+
+msgid "Global safety warnings and per-product overrides"
+msgstr "Avertissements de sécurité globaux et remplacements par produit"
+
+msgid "Custom title, product tab placement and the [gpsr_info] shortcode"
+msgstr "Titre personnalisé, placement de l’onglet produit et le shortcode [gpsr_info]"
+
+msgid "Additional product structured data"
+msgstr "Données structurées produit additionnelles"
+
+msgid "Discover GPSR Pro"
+msgstr "Découvrir GPSR Pro"
+
+msgid "This plugin helps display product safety information. It does not verify that the information is complete or provide a legal compliance guarantee."
+msgstr "Ce plugin aide à afficher les informations de sécurité produit. Il ne vérifie pas leur exhaustivité et ne fournit aucune garantie de conformité légale."
+
+msgid "GPSR Lite is inactive while GPSR Pro is active. Pro keeps full control of GPSR settings and product output. You can deactivate Lite without losing product data."
+msgstr "GPSR Lite est inactif tant que GPSR Pro est actif. Pro garde le contrôle complet des réglages GPSR et de l’affichage produit. Vous pouvez désactiver Lite sans perdre les données produit."
+
+msgid "GPSR Product Safety Lite requires WooCommerce to be installed and active."
+msgstr "GPSR Product Safety Lite nécessite WooCommerce installé et actif."
+
+msgid "Another edition is network-active. Switch editions from Network Admin rather than overriding a network plugin on one site."
+msgstr "Une autre édition est active sur le réseau. Changez d’édition depuis l’administration réseau plutôt qu’en écrasant un plugin réseau sur un site."
+
+msgid "Update the inactive OrderProof edition before removing it. Its older uninstaller cannot safely run beside the active edition. Shared evidence has not been deleted."
+msgstr "Mettez à jour l’édition OrderProof inactive avant de la supprimer. Son ancien désinstalleur ne peut pas s’exécuter en toute sécurité à côté de l’édition active. Les preuves partagées n’ont pas été supprimées."
+
+msgid "Edition changed. Only the selected edition is active. Shared data and Pro settings are preserved. The inactive copy can be removed from Plugins."
+msgstr "Édition changée. Seule l’édition sélectionnée est active. Les données partagées et les réglages Pro sont conservés. La copie inactive peut être supprimée depuis Extensions."
